@@ -1,0 +1,11 @@
+{
+  "AllowedExtensions": {
+    "*": false,
+    "ms-python.python": "stable",
+    "ms-python.vscode-pylance": "stable",
+    "redhat.vscode-yaml": "stable",
+    "hashicorp.terraform": "stable"
+  },
+  "ExtensionsAutoUpdate": "on"
+}
+
