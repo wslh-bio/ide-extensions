@@ -1,10 +1,14 @@
 {
   "AllowedExtensions": {
     "*": false,
-    "ms-python.python": "stable",
-    "ms-python.vscode-pylance": "stable",
-    "redhat.vscode-yaml": "stable",
-    "hashicorp.terraform": "stable"
+    "ms-python.python"          : "stable",
+    "ms-python.vscode-pylance"  : "stable",
+    "redhat.vscode-yaml"        : "stable",
+    "hashicorp.terraform"       : "stable"
+    "golang.go"                 : "stable",
+    "microsoft"                 : "stable",
+    "github"                    : "stable"
+
   },
   "ExtensionsAutoUpdate": "on"
 }
