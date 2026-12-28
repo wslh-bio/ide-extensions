@@ -1,8 +1,8 @@
 {
   "AllowedExtensions": {
     "*": false,
-    "ms-python.python": "stable",
-    "ms-python.vscode-pylance": "stable",
+    "ms-python": "stable",
+    "ms-vscode": "stable",
     "redhat.vscode-yaml": "stable",
     "hashicorp.terraform": "stable"
   },
