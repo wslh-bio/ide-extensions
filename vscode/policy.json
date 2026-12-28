@@ -2,7 +2,7 @@
   "AllowedExtensions": {
     "*": false,
     "redhat.vscode-yaml"        : "stable",
-    "hashicorp.terraform"       : "stable"
+    "hashicorp.terraform"       : "stable",
     "golang.go"                 : "stable",
     "microsoft"                 : "stable",
     "github"                    : "stable"
